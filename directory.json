@@ -2066,10 +2066,7 @@
       "endpoint": "https://api.apikami.com/x402",
       "listingType": "live",
       "trialSupported": false,
-      "chains": [
-        "base",
-        "solana"
-      ],
+      "chains": ["base", "solana"],
       "payTo": {
         "base": "0x4dCE9175274e1188b762aEE16b3206Db8aF59e68",
         "solana": "86eGFadh1MvmiGLSnGCHarEE7MxANL3ezcEHJgGPE5HW"
